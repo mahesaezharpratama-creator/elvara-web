@@ -1,0 +1,17 @@
+# netlify.toml
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Mengarahkan panggilan browser /api/* ke serverless function kita
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+
+# Mengarahkan semua rute lainnya ke halaman utama React (SPA Fallback)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

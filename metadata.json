@@ -1,0 +1,6 @@
+{
+  "name": "Elvara Company",
+  "description": "High-conversion landing page and interactive AI solution consultant for Elvara Company, offering web development from Essential Landing Pages to custom enterprise PWAs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
